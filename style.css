@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  text-align: center;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+}
+
+.screen {
+  display: none;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.active {
+  display: flex;
+}
+
+.title {
+  font-size: 40px;
+  animation: zoom 2s infinite alternate;
+}
+
+@keyframes zoom {
+  from { transform: scale(1); }
+  to { transform: scale(1.2); }
+}
+
+.game-area {
+  width: 320px;
+  height: 420px;
+  background: #1a1a2e;
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.basket {
+  position: absolute;
+  bottom: 10px;
+  left: 120px;
+  font-size: 30px;
+}
+
+.item {
+  position: absolute;
+  font-size: 26px;
+}
+
+#lifeBar {
+  margin: 10px;
+  font-size: 20px;
+}

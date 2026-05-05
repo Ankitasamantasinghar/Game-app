@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cartoon Catcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🎬 SPLASH -->
+<div id="splash" class="screen active">
+  <h1 class="title">🧸 Cartoon Catcher</h1>
+</div>
+
+<!-- 📜 INSTRUCTIONS -->
+<div id="instructions" class="screen">
+  <h2>📜 How to Play</h2>
+  <p>Catch animals 🧸🐶🐱 → +1 score</p>
+  <p>Catch hearts ❤️ → gain life</p>
+  <p>Avoid bombs 💣 → lose life / game over</p>
+  <button onclick="showLevels()">Next ➡️</button>
+</div>
+
+<!-- 🎯 LEVELS -->
+<div id="levels" class="screen">
+  <h2>🎯 Choose Level</h2>
+  <button onclick="startGame('easy')">Easy</button>
+  <button onclick="startGame('medium')">Medium</button>
+  <button onclick="startGame('hard')">Hard</button>
+</div>
+
+<!-- 🎮 GAME -->
+<div id="game" class="screen">
+  <p>Score: <span id="score">0</span></p>
+  <p>Time: <span id="time">0s</span></p>
+  <div id="lifeBar">Lives: </div>
+
+  <div class="game-area" id="gameArea">
+    <div class="basket" id="basket">🧺</div>
+  </div>
+</div>
+
+<!-- 🎵 MUSIC -->
+<audio id="bgMusic" loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
